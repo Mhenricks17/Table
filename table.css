@@ -1,0 +1,72 @@
+body {
+    color: rgb(28, 3, 61);
+    background-color: greyhite;
+    background-image: url('monkey-baby-monkey.gif');
+    background-repeat: repeat;
+}
+
+h1, p, footer {
+    width: 45%;
+    margin: 10px auto;
+}
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+h1 {
+    background-color: cyan;
+    border: solid black 5px;
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 40px;
+    padding: 10px;
+}
+table {
+    background-color: white;
+    border: solid black 5px;
+    border-collapse: collapse;
+    width: 50%;
+    margin: 0 auto;
+}
+
+th, td {
+    background-color: cyan;
+    border: 1px solid orange;
+    padding: 8px;
+    text-align: center;
+}
+
+tr:hover th, tr:hover td {
+    background-color: yellow;
+}
+td {
+    font-family: 'Courier New', Courier, monospace;
+}
+caption {
+     width: 30%;
+    margin: 10px auto;
+    background-color: cyan;
+    border: solid black 5px;
+    border-radius: 50%;
+    caption-side: bottom;
+    font-style: italic;
+    margin-top: 8px;
+}
+p{
+    border: solid black 5px;
+    background-color: cyan;
+    text-align: center;
+    font-size: 20px;
+    padding: 10px;
+}
+footer {
+  font-size: 24px;
+  background-color:cyan;
+  border: 10px solid black;
+  text-align: center;
+  color: black;
+  margin-top: 30px;
+  padding: 10px;
+}
